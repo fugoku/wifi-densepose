@@ -1,4 +1,7 @@
 import { heroui } from "@heroui/theme";
+import { createRequire } from 'module';
+
+const require = createRequire(import.meta.url);
 
 /** @type {import('tailwindcss').Config} */
 export default {
